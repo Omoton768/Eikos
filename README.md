@@ -1,16 +1,22 @@
 # Eikos: Seeing the Unseen
 
-> "Yes, very safe. 50/50."
->
-> "50/50? What, like 50% we live, 50% we die?"
->
-> "Yes. That's why we drive through night, it's much safer."
->
-> "How much safer?"
->
-> "50/50."
-
 Calibrated, active partial-observation classification on Fashion-MNIST, written in NumPy with hand-written backpropagation.
+
+---
+
+*"Yes, very safe. 50/50."*
+
+*"50/50? What, like 50% we live, 50% we die?"*
+
+*"Yes. That's why we drive through night, it's much safer."*
+
+*"How much safer?"*
+
+*"50/50."*
+
+— *War Dogs*
+
+---
 
 ## What is used, and for what
 
